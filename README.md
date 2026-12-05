@@ -1,4 +1,4 @@
-# ナポの幻鉱 -MABOROSHI-
+# ほりほりナポ
 
 ブラウザで遊べる採掘ゲーム。
 
@@ -9,7 +9,7 @@ https://tanoshiku-programming.github.io/maboroshi/
 | 矢印 | 移動 |
 | Z | 採掘 |
 | X | ハシゴを降りる |
-| S | みせ |
+| S | みせ（←→ で売り場を切り替え） |
 | C | 怪しい薬を飲む |
 | M | BGM の切り替え |
 | R | もう一度（クリア後） |
